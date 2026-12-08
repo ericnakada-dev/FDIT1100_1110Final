@@ -1,0 +1,244 @@
+<!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+<!-- Contact Page -->
+<!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | GIL Team Portfolio</title>
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+    <!-- Header -->
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+    <header>
+      <div id="headerLeft">
+        <button id="btnMenu" type="button">Menu</button>
+
+        <a id="headerLogo" href="index.html"
+          ><img src="images/logo.png" alt="Team Logo"
+        /></a>
+      </div>
+
+      <p id="mobilePageName">Contact</p>
+
+      <nav id="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a class="currentPage" href="contact.html">Contact</a></li>
+          <li><a href="services.html">Services</a></li>
+        </ul>
+      </nav>
+
+      <div id="themeToggle">
+        <p>Theme:</p>
+        <button id="btnTheme" type="button">Light</button>
+      </div>
+    </header>
+
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+    <!-- Main -->
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+    <main id="contactMain">
+      <section id="contactOverview">
+        <h1>Get in Touch</h1>
+
+        <ul>
+          <li>
+            <a
+              class="link"
+              href="mailto:eric.nakada@student.kpu.ca"
+              target="_blank"
+              >Email</a
+            >
+          </li>
+
+          <li>
+            <a
+              class="link"
+              href="https://github.com/ericnakada-dev/FDIT1100_1110Final"
+              target="_blank"
+              >GitHub Org</a
+            >
+          </li>
+
+          <li>
+            <a class="link" href="https://x.com/TKG_ACNH" target="_blank"
+              >Twitter</a
+            >
+          </li>
+
+          <li>
+            <a
+              class="link"
+              href="https://www.figma.com/proto/DShn3feDUao4vBw5ubmEOx/MayyadahFinal_Wireframes?node-id=61-1097&p=f&t=qO89RJg9n7skjfVm-0&scaling=contain&content-scaling=fixed&page-id=2%3A12&starting-point-node-id=61%3A1097"
+              target="_blank"
+              >Discord Server</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+      <!-- Form -->
+      <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+      <form
+        id="userInputs"
+        action="#"
+        method="post"
+        autocomplete="off"
+        novalidate
+      >
+        <!-- Section and H2 are simpler to style than Fieldset and Legend -->
+
+        <!-- Effectively <fieldset> -->
+        <section id="contactForm">
+          <!-- Effectively <legend> -->
+          <h2>Contact Form</h2>
+
+          <p class="required">*Required Field</p>
+
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+          <!-- Full Name -->
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+          <div class="formGroup">
+            <label for="inputName"
+              ><span class="required">*</span>Full Name:</label
+            >
+            <input
+              type="text"
+              name="fullName"
+              id="inputName"
+              placeholder="George Papazian"
+              required
+            />
+          </div>
+
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+          <!-- Email Address -->
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+          <div class="formGroup">
+            <label for="inputEmail"
+              ><span class="required">*</span>Email Address:</label
+            >
+            <input
+              type="email"
+              name="email"
+              id="inputEmail"
+              placeholder="connect@opto.media"
+              required
+            />
+          </div>
+
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+          <!-- Phone Number -->
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+          <div class="formGroup">
+            <label for="inputPhone">Phone Number:</label>
+            <input
+              type="tel"
+              name="phone"
+              id="inputPhone"
+              placeholder="604-729-4443"
+            />
+          </div>
+
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+          <!-- Company Name -->
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+          <div class="formGroup">
+            <label for="inputCompany">Company Name:</label>
+            <input
+              type="text"
+              name="company"
+              id="inputCompany"
+              placeholder="OptoMedia"
+            />
+          </div>
+
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+          <!-- Message Box -->
+          <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+          <div class="messageGroup">
+            <div id="messageInfo">
+              <label for="inputMessage"
+                ><span class="required">*</span>Message:</label
+              >
+              <p id="charCount">0/100</p>
+            </div>
+            <textarea
+              name="message"
+              id="inputMessage"
+              placeholder="Describe your project or current challenge, or just say hi"
+              required
+              minlength="5"
+            ></textarea>
+          </div>
+
+          <p class="formFailure" id="validationMsg"></p>
+        </section>
+
+        <button id="btnSubmit" type="submit">Submit</button>
+      </form>
+    </main>
+
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+    <!-- Footer -->
+    <!-- 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 -->
+
+    <footer>
+      <ul>
+        <li id="footerLogo">
+          <a href="index.html"><img src="images/logo.png" alt="Team Logo" /></a>
+        </li>
+        <li>
+          <a
+            class="link"
+            href="mailto:eric.nakada@student.kpu.ca"
+            target="_blank"
+            >Email</a
+          >
+        </li>
+        <li>
+          <a
+            class="link"
+            href="https://github.com/ericnakada-dev/FDIT1100_1110Final"
+            target="_blank"
+            >GitHub Org</a
+          >
+        </li>
+        <li>
+          <p>&copy; Copyright 2026</p>
+        </li>
+        <li>
+          <a class="link" href="https://x.com/TKG_ACNH" target="_blank"
+            >Twitter</a
+          >
+        </li>
+        <li>
+          <a
+            class="link"
+            href="https://www.figma.com/proto/DShn3feDUao4vBw5ubmEOx/MayyadahFinal_Wireframes?node-id=61-1097&p=f&t=qO89RJg9n7skjfVm-0&scaling=contain&content-scaling=fixed&page-id=2%3A12&starting-point-node-id=61%3A1097"
+            target="_blank"
+            >Discord Server</a
+          >
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
