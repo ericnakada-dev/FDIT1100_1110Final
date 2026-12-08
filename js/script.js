@@ -61,6 +61,17 @@ btnMenu.addEventListener("click", () => {
   sideMenu.classList.toggle("menuOpen");
 });
 
+// Close menu when clicking outside
+document.addEventListener("click", (event) => {
+  // .target identifies the clicked HTML element
+  // .contains checks if the HTML element is inside the variable
+  // ! flips the bool from .contains
+  // The click HTML element should also be outside the header's menu button
+  if (!sideMenu.contains(event.target) && !btnMenu.contains(event.target)) {
+    sideMenu.classList.remove("menuOpen");
+  }
+});
+
 /* 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 */
 /* 3. Contact form validation (option 6) */
 /* 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 */
